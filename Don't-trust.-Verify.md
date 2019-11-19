@@ -35,3 +35,5 @@ If all values check out you can try to broadcast your transaction via [https://w
 ![Komodo Explorer broadcast](https://imgur.com/VZpxeOd.png)
 
 Alternatively you can use KMD rewards claiming tool again with "Don't broadcast transaction" switch set off.
+
+In case ANY of the values don't match please submit a Github ticket [https://github.com/pbca26/hw-kmd-reward-claim/issues/new](https://github.com/pbca26/hw-kmd-reward-claim/issues/new) or tag pbca26#5430 on Komodo discord server.
