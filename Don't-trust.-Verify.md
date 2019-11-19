@@ -30,7 +30,7 @@ If all is good you should see a similar long string on your screen. Copy it to c
 
 Open [https://www.atomicexplorer.com/#/transaction-decoder](https://www.atomicexplorer.com/#/transaction-decoder). Paste previously copied raw transaction string and press "Decode transaction" button. Scroll down and verify in "outputs" section that the address and amount are matching to what you saw on "Claim Rewards" modal.
 
-![Atomic Explorer](https://imgur.com/RiH6jSX)
+![Atomic Explorer](https://imgur.com/RiH6jSX.png)
 
 If all values check out you can try to broadcast your transaction via [https://www.kmdexplorer.io/tx/send](https://www.kmdexplorer.io/tx/send)
 
