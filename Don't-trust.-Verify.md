@@ -5,6 +5,7 @@ First, open the online tool [https://pbca26.github.io/hw-kmd-reward-claim](https
 Choose your vendor, then click on "Check Rewards" button.
 
 Below UTXO data you should see two buttons "Show Xpub" and "Claim Rewards". Click on "Show Xpub" to reveal your Xpub key. Copy it to clipboard.
+
 **Warning:** never post your Xpub anywhere on the Internet as it's going to leak all public addresses associated with a given Xpub key (account).
 
 ![Xpub](https://imgur.com/1HWUlLJ.png)
