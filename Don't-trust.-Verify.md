@@ -1,6 +1,6 @@
 The following guide is going to explain how to verify your KMD rewards claim transaction.
 
-First, open the online tool [https://pbca26.github.io/hw-kmd-reward-claim](https://pbca26.github.io/hw-kmd-reward-claim).
+First, open the online tool [https://pbca26.github.io/hw-kmd-reward-claim/#enable-verify](https://pbca26.github.io/hw-kmd-reward-claim/#enable-verify).
 
 Choose your vendor, then click on "Check Rewards" button.
 
