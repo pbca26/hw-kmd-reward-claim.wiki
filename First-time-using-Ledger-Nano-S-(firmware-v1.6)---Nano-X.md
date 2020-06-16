@@ -4,6 +4,6 @@ WebUSB is a default communication method to work with Ledger Nano S (firmware v1
 
 In case you see an error after clicking on "Check rewards" button try to exit KMD app on your ledger device then click on "Check rewards" button again.
 
-Note: If you're experiencing various timeout issues while using your Ledger device please use "Nano S firmware v1.6 / WebUSB" option in Ledger mode dropdown.
+_Note: If you're experiencing various timeout issues while using your Ledger device please use "Nano S firmware v1.6 / WebUSB" option in Ledger mode dropdown._
 
 ![WebUSB option](https://i.imgur.com/8BmL6jG.png?1)
